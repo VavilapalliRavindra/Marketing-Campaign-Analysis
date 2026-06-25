@@ -1,0 +1,12 @@
+Marketing-campaign-analysis/
+│
+├── data/
+├── images/
+├── reports/
+├── sql/
+├── src/
+├── dashboard.py
+├── main.py
+├── README.md
+├── requirements.txt
+└── .gitignore
